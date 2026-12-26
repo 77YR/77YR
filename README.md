@@ -1,6 +1,6 @@
 # Yafi Rahman
 
-I build tools for studying and thinking, mostly at UT Dallas.
+I build tools for studying and thinking, mostly for myself.
 
 ## Projects
 
